@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.8"
+        android:scaleY="0.8">
+        <!-- Printer Top Paper -->
+        <path
+            android:fillColor="#ECEFF1"
+            android:pathData="M38,22h32v18h-32z" />
+        <path
+            android:fillColor="#B0BEC5"
+            android:pathData="M44,27h20v2h-20z M44,32h14v2h-14z" />
+        
+        <!-- Printer Body -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M30,38h48c4.4,0 8,3.6 8,8v18c0,3.3 -2.7,6 -6,6h-50c-3.3,0 -6,-2.7 -6,-6v-18c0,-4.4 3.6,-8 8,-8z" />
+        <!-- Printer accent slot -->
+        <path
+            android:fillColor="#0D47A1"
+            android:pathData="M34,54h40v4h-40z" />
+        <!-- LED indicator -->
+        <path
+            android:fillColor="#00E676"
+            android:pathData="M74,44m-2,0a2,2 0,1,1 4,0a2,2 0,1,1 -4,0" />
+        
+        <!-- Printed Document (ID Photo card output) -->
+        <path
+            android:fillColor="#FFF9C4"
+            android:pathData="M34,58h40v28h-40z" />
+        <path
+            android:fillColor="#FFD54F"
+            android:pathData="M38,62h12v14h-12z" />
+        <!-- Photo silhouette in printed card -->
+        <path
+            android:fillColor="#5D4037"
+            android:pathData="M44,65m-2.5,0a2.5,2.5 0,1,1 5,0a2.5,2.5 0,1,1 -5,0 M40,73c0,-2.2 1.8,-4 4,-4s4,1.8 4,4z" />
+        <!-- Card Text Lines -->
+        <path
+            android:fillColor="#0288D1"
+            android:pathData="M54,63h16v2.5h-16z M54,68h12v2h-12z M54,73h14v2h-14z" />
+
+        <!-- Gold Star/Badge on bottom corner -->
+        <path
+            android:fillColor="#FFB300"
+            android:pathData="M70,72l2.5,5 5.5,0.8 -4,3.9 0.9,5.5 -4.9,-2.6 -4.9,2.6 0.9,-5.5 -4,-3.9 5.5,-0.8z" />
+    </group>
+</vector>

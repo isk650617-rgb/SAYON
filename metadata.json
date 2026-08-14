@@ -1,0 +1,6 @@
+{
+  "name": "Sayon Online Center",
+  "description": "সায়ন অনলাইন সেন্টার - বাহুতালী, সুতি, মুর্শিদাবাদ। প্রিন্ট, পাসপোর্ট ফটো মেকার, আধার ও প্যান কার্ড, জেরক্স, লেমিনেশন ও সমস্ত অনলাইন কাজের বিশ্বস্ত প্রতিষ্ঠান।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
